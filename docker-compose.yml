@@ -1,0 +1,13 @@
+services:
+  aivoiceagent:
+    build: 
+      context: ./RAG
+      dockerfile: Dockerfile
+    container_name: aivoiceagent
+    volumes:
+      - ./RAG:/app
+    working_dir: /app
+    command: python main.py
+    # Uncomment and set if your app needs ports exposed
+    # ports:
+    #   -
